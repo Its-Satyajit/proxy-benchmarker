@@ -70,7 +70,7 @@ jobs:
       # The tag points at the commit whose source produced this bundle. The sync
       # step below then commits the same bundle plus the new pin on top of it.
       - name: Create or Update GitHub Release
-        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3
         with:
           tag_name: ${{ steps.tag.outputs.version }}
           name: "Release ${{ steps.tag.outputs.version }}"
